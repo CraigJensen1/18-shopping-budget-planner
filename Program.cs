@@ -1,4 +1,4 @@
-namespace ShoppingBudgetPlanner;
+namespace ShoppingTotal;
 
 internal class Program
 {

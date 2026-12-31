@@ -1,4 +1,4 @@
-# Lesson: 18: Shopping Budget Planner
+# Lesson: 18: Shopping Total
 
 Cheat concern: medium
 
@@ -16,7 +16,7 @@ Choosing between int.Parse() and decimal.Parse(), multiplying an int by a decima
 
 ## Instructions (step by step)
 
-Lesson: Shopping Budget Planner. The student writes a C# program that works out the total cost of buying several of one item.
+Lesson: Shopping Total. The student writes a C# program that works out the total cost of buying several of one item.
 
 1. Starter runs. Have the student run the starter with dotnet run and confirm it builds with no errors.
 2. Read the item. The student asks what the user is buying and stores it as text. The next question can use that word, as in the example. A yellow warning about a possible null value after Console.ReadLine is fine for now.

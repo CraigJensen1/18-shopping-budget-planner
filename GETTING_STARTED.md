@@ -1,4 +1,4 @@
-# 18: Shopping Budget Planner
+# 18: Shopping Total
 
 **Start here.** Claude is your tutor for this assignment. It guides you one checkpoint at a time, asks questions, gives hints and reviews your code when you ask. **Claude teaches and reviews, but it won't write your code.**
 
